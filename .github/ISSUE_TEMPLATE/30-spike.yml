@@ -1,0 +1,21 @@
+name: "SPIKE：調査・試作"
+description: "実装の前に、分からないことを短く確かめる。1週間で終わる大きさにし、超えるなら分ける。"
+title: "[SPIKE] <確かめること>"
+labels: ["type:spike"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 確かめたいこと
+      placeholder: |
+        - 例：ライブラリ A の関数 f は、入力が空のときに何を返すか
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: その結果で何を決めるか
+      placeholder: |
+        - 例：A を使うか、自分で書くか
+    validations:
+      required: true
