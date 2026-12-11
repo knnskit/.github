@@ -1,6 +1,6 @@
 # .github
 
-knnskit のリポジトリで使う、既定の Issue と PR のテンプレートです。自分の `.github/ISSUE_TEMPLATE` や PR のテンプレートを持たないリポジトリで使われます。
+既定の Issue と PR のテンプレートです。自分の `.github/ISSUE_TEMPLATE` や PR のテンプレートを持たないリポジトリで使われます。
 
 | ファイル | 用途 |
 |---|---|
@@ -10,8 +10,6 @@ knnskit のリポジトリで使う、既定の Issue と PR のテンプレー�
 | `.github/ISSUE_TEMPLATE/40-bug.md` | `[BUG]` 不具合 |
 | `.github/ISSUE_TEMPLATE/50-docs.md` | `[DOCS]` 文書 |
 | `.github/PULL_REQUEST_TEMPLATE.md` | PR |
-
-題（Issue・PR）、ブランチ、commit の書式は、研究室のコーディングのガイドラインに合わせています。テンプレートの構成は、公開されている研究室のテンプレートを参考にし、文は書き直しました。
 
 ## PR の書き方
 
