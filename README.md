@@ -1,14 +1,14 @@
 # .github
 
-knnskit のリポジトリで使う、既定の Issue のフォームと PR のテンプレートです。自分の `.github/ISSUE_TEMPLATE` や PR のテンプレートを持たないリポジトリで使われます。
+knnskit のリポジトリで使う、既定の Issue と PR のテンプレートです。自分の `.github/ISSUE_TEMPLATE` や PR のテンプレートを持たないリポジトリで使われます。
 
 | ファイル | 用途 |
 |---|---|
-| `.github/ISSUE_TEMPLATE/10-impl.yml` | `[IMPL]` 実装 |
-| `.github/ISSUE_TEMPLATE/20-exp.yml` | `[EXP]` 実験 |
-| `.github/ISSUE_TEMPLATE/30-spike.yml` | `[SPIKE]` 調査・試作 |
-| `.github/ISSUE_TEMPLATE/40-bug.yml` | `[BUG]` 不具合 |
-| `.github/ISSUE_TEMPLATE/50-docs.yml` | `[DOCS]` 文書 |
+| `.github/ISSUE_TEMPLATE/10-impl.md` | `[IMPL]` 実装 |
+| `.github/ISSUE_TEMPLATE/20-exp.md` | `[EXP]` 実験 |
+| `.github/ISSUE_TEMPLATE/30-spike.md` | `[SPIKE]` 調査・試作 |
+| `.github/ISSUE_TEMPLATE/40-bug.md` | `[BUG]` 不具合 |
+| `.github/ISSUE_TEMPLATE/50-docs.md` | `[DOCS]` 文書 |
 | `.github/PULL_REQUEST_TEMPLATE.md` | PR |
 
 題（Issue・PR）、ブランチ、commit の書式は、研究室のコーディングのガイドラインに合わせています。テンプレートの構成は、公開されている研究室のテンプレートを参考にし、文は書き直しました。
@@ -25,16 +25,16 @@ squash merge では PR の本文が commit の本文になります。そのた�
 
 ## gh で作るとき
 
-`gh issue create` は Issue のフォーム（`.yml`）を読みません。`gh pr create` も、対話なしではテンプレートを使いません。テンプレートの見出し（Issue は `### <欄の名前>`、PR は `## <欄の名前>`）に沿って `--body` を書き、Issue には `--label type:<種類>` を付けます。テンプレートは次のコマンドで読めます。
+対話で使えば、`gh issue create` ではテンプレートを選べ、`gh pr create` ではテンプレートが本文に入ります。対話なし（エージェントなど）では使われないので、テンプレートの見出し（Issue は `### <欄の名前>`、PR は `## <欄の名前>`）に沿って `--body` を書き、Issue には `--label type:<種類>` を付けます。テンプレートは次のコマンドで読めます。
 
 ```sh
 gh api repos/knnskit/.github/contents/.github/PULL_REQUEST_TEMPLATE.md --jq .content | base64 -d
-gh api repos/knnskit/.github/contents/.github/ISSUE_TEMPLATE/10-impl.yml --jq .content | base64 -d
+gh api repos/knnskit/.github/contents/.github/ISSUE_TEMPLATE/10-impl.md --jq .content | base64 -d
 ```
 
 ## 使うリポジトリで最初に行うこと
 
-フォームが付けるラベルを作ります。
+テンプレートが付けるラベルを作ります。
 
 ```sh
 for l in type:impl type:exp type:spike type:bug type:docs; do gh label create "$l" -R <owner>/<repo>; done
