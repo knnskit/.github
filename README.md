@@ -14,10 +14,10 @@ Issue と PR のテンプレート。自分の `.github/ISSUE_TEMPLATE` や PR �
 
 ## ブランチの命名
 
-- <type>/<issue-number>-<short-title>
-  - <type>: issueでつけたラベルimpl, exp, spike, bug, docs 
-  - <issue-number>: デフォルトのブランチ名に入っている数字がIssue number 
-  - <short-title>: 作業内容を英語で短く書く
+- ```<type>/<issue-number>-<short-title>```
+  - ```<type>```: issueでつけたラベルimpl, exp, spike, bug, docs 
+  - ```<issue-number>```: デフォルトのブランチ名に入っている数字がIssue number 
+  - ```<short-title>```: 作業内容を英語で短く書く
 
 ## PR の書き方
 
