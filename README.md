@@ -11,6 +11,14 @@ Issue と PR のテンプレート。自分の `.github/ISSUE_TEMPLATE` や PR �
 | `.github/ISSUE_TEMPLATE/50-docs.md` | `[DOCS]` 文書 |
 | `.github/PULL_REQUEST_TEMPLATE.md` | PR |
 
+
+## ブランチの命名
+
+- <type>/<issue-number>-<short-title>
+  - <type>: issueでつけたラベルimpl, exp, spike, bug, docs 
+  - <issue-number>: デフォルトのブランチ名に入っている数字がIssue number 
+  - <short-title>: 作業内容を英語で短く書く
+
 ## PR の書き方
 
 - 題：`<type>(<scope>): <要約>`。type と scope は英語、要約は日本語（例：`impl(solver): 境界条件 B に対応する`）。
@@ -26,6 +34,9 @@ Issue と PR のテンプレート。自分の `.github/ISSUE_TEMPLATE` や PR �
 ```sh
 for l in type:impl type:exp type:spike type:bug type:docs; do gh label create "$l" -R <owner>/<repo>; done
 ```
+
+## 参考
+https://github.com/koki-yamada-lab/lab-coding-guideline を参考にした。
 
 squash merge だけを許し、commit の題を PR の題、本文を PR の本文にする。マージ後はブランチを消す。
 
