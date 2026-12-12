@@ -1,6 +1,6 @@
 # .github
 
-Issue と PR のテンプレート。自分の `.github/ISSUE_TEMPLATE` や PR のテンプレートを持たないリポジトリで使われる。
+Issue・ブランチの命名・コミット・PR のテンプレート。自分の `.github/ISSUE_TEMPLATE` や PR のテンプレートを持たないリポジトリで使われる。
 
 | ファイル | 用途 |
 |---|---|
