@@ -1,6 +1,6 @@
 # .github
 
-既定の Issue と PR のテンプレートです。自分の `.github/ISSUE_TEMPLATE` や PR のテンプレートを持たないリポジトリで使われます。
+Issue と PR のテンプレート。自分の `.github/ISSUE_TEMPLATE` や PR のテンプレートを持たないリポジトリで使われる。
 
 | ファイル | 用途 |
 |---|---|
@@ -17,18 +17,17 @@
 - 変更と意図：何をなぜ変えたか。見てほしい点があれば書く。
 - 確かめ方と結果：実行したコマンドと結果（テストの数、出力の要点、図へのリンクなど）。実験の PR では、実験ページへのリンクと、記録から結果を確かめたことも書く。
 - 関連 Issue：`Fixes #<番号>`。
-- 使わない欄は消してよい。認証情報と個人情報は貼らない。
 
 
 ## 使うリポジトリで最初に行うこと
 
-テンプレートが付けるラベルを作ります。
+テンプレートが付けるラベルを作る。
 
 ```sh
 for l in type:impl type:exp type:spike type:bug type:docs; do gh label create "$l" -R <owner>/<repo>; done
 ```
 
-squash merge だけを許し、commit の題を PR の題、本文を PR の本文にします。マージ後はブランチを消します。
+squash merge だけを許し、commit の題を PR の題、本文を PR の本文にする。マージ後はブランチを消す。
 
 ```sh
 gh api -X PATCH repos/<owner>/<repo> -F allow_squash_merge=true -F allow_merge_commit=false -F allow_rebase_merge=false \
