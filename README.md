@@ -13,22 +13,12 @@
 
 ## PR の書き方
 
-squash merge では PR の本文が commit の本文になります。そのため、テンプレートには注記を1行だけ置き、書き方はここにまとめます。
-
 - 題：`<type>(<scope>): <要約>`。type と scope は英語、要約は日本語（例：`impl(solver): 境界条件 B に対応する`）。
 - 変更と意図：何をなぜ変えたか。見てほしい点があれば書く。
 - 確かめ方と結果：実行したコマンドと結果（テストの数、出力の要点、図へのリンクなど）。実験の PR では、実験ページへのリンクと、記録から結果を確かめたことも書く。
 - 関連 Issue：`Fixes #<番号>`。
 - 使わない欄は消してよい。認証情報と個人情報は貼らない。
 
-## gh で作るとき
-
-対話で使えば、`gh issue create` ではテンプレートを選べ、`gh pr create` ではテンプレートが本文に入ります。対話なし（エージェントなど）では使われないので、テンプレートの見出し（Issue は `### <欄の名前>`、PR は `## <欄の名前>`）に沿って `--body` を書き、Issue には `--label type:<種類>` を付けます。テンプレートは次のコマンドで読めます。
-
-```sh
-gh api repos/knnskit/.github/contents/.github/PULL_REQUEST_TEMPLATE.md --jq .content | base64 -d
-gh api repos/knnskit/.github/contents/.github/ISSUE_TEMPLATE/10-impl.md --jq .content | base64 -d
-```
 
 ## 使うリポジトリで最初に行うこと
 
