@@ -117,7 +117,7 @@ Issue・ブランチ・PR の作成を省略する。
 
 <type>(<scope>): <summary>
 
-英語で記載する。scope は必要に応じて省略する。
+scope は必要に応じて省略する。
 
 | type | 用途 | 例 |
 |---|---|---|
@@ -134,10 +134,10 @@ PR テンプレート を使用する。
 
 ### タイトル
 
-<type>(<scope>): <日本語の要約>
+<type>(<scope>): <要約>
 
 type は対応する Issue の種類を使用する。
-scope は変更対象を表す短い英語とする。
+scope は変更対象を表す短い単語とする。
 
 例：
 
@@ -220,4 +220,4 @@ gh api -X PATCH "repos/$repo" \
 
 本ガイドラインは、以下の資料を参考に作成した。
 
-- koki-yamada-lab / lab-coding-guideline
+- [koki-yamada-lab / lab-coding-guideline](https://github.com/koki-yamada-lab/lab-coding-guideline/tree/main)
