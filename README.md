@@ -126,7 +126,9 @@ scope は必要に応じて省略する。
 | docs | 文書の変更 | docs: update experiment guide |
 | test | テストの追加・修正 | test(solver): verify convergence |
 | chore | 設定・保守・その他の変更 | chore: update dependencies |
-| wip | 作業途中の記録 | wip: implement baseline model |
+| refactor | 振る舞いを維持した構造改善 | refactor(solver): extract integration logic |
+| perf | 処理速度・メモリ使用量の改善 | perf(matrix): reduce allocations |
+
 
 ## Pull Request
 
