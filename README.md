@@ -129,7 +129,7 @@ scope は必要に応じて省略する。
 | refactor | 振る舞いを維持した構造改善 | refactor(solver): extract integration logic |
 | perf | 処理速度・メモリ使用量の改善 | perf(matrix): reduce allocations |
 
-作業ブランチでの一時保存に限り、`wip` を使用できる。
+作業ブランチでの一時保存に限り、`wip` を使用する。
 `wip` は squash merge 後の統合先の履歴には残さない。
 
 ## Pull Request
