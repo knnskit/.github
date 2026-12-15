@@ -197,11 +197,13 @@ scope は変更対象を表す短い単語とする。
 
 テンプレートで使用するラベルを対象リポジトリに作成する。
 
+```
 repo="<owner>/<repo>"
 
 for label in type:impl type:exp type:spike type:bug type:docs; do
   gh label create "$label" --repo "$repo"
 done
+```
 
 ### マージ設定
 
@@ -211,6 +213,7 @@ done
 - squash commit のタイトルと本文に PR のタイトルと本文を使用する。
 - マージ後に作業ブランチを自動削除する。
 
+```
 repo="<owner>/<repo>"
 
 gh api -X PATCH "repos/$repo" \
@@ -220,6 +223,7 @@ gh api -X PATCH "repos/$repo" \
   -f squash_merge_commit_title=PR_TITLE \
   -f squash_merge_commit_message=PR_BODY \
   -F delete_branch_on_merge=true
+```
 
 ## 参考
 
